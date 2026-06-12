@@ -1,0 +1,22 @@
+# --- SBS On Demand Essential Video & API Domains ---
+sbs.com.au
+://sbs.com.au
+://sbs.com.au
+://sbs.com.au
+://sbs.com.au
+
+# --- Media Players & Video Streaming CDNs ---
+videocdn-sbs.akamaized.net
+sbsvodns-vh.akamaihd.net
+e7065.e2.akamaiedge.net
+a463.w10.akamai.net
+a790.w16.akamai.net
+
+# --- Video Distribution & Platform Management ---
+://theplatform.com
+thefilter.com
+://thefilter.com
+
+# --- Ad Request fallbacks (Required for video initialization) ---
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net
